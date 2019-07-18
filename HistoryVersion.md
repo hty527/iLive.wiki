@@ -5,9 +5,5 @@
 >1. 完成礼物交互模块。br/>
 >2. 完成直播间功能和模块，实现礼物交互、礼物中奖、礼物动画、发言聊天、点赞等功能。<br/>
 >3. 主页悬浮球按钮功能。<br/>
-
-[Android音乐播放器封装]: https://www.jianshu.com/p/9051b96c02f9 "Android音乐播放器封装"
-**音乐播放器:**[Android音乐播放器封装]
-
 [1.0.0]: https://github.com/Yuye584312311/iLive/wiki/HistoryVersion "1.0.0版本下载地址"
 **下载地址:**[1.0.0]
